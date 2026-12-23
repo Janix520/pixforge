@@ -1,6 +1,6 @@
 # PixForge
 
-纯 Java 图像处理与特征提取库：**零运行时依赖**，所有 API 直接收发 `BufferedImage`，一行完成常用操作。覆盖点运算、滤波、边缘、形态学、阈值分割、几何透视、形状拓扑、图像特征、FAST/ORB/SIFT/SURF 关键点、标注与 Swing 预览，并预留可插拔 GPU 加速 SPI。
+纯 Java 图像处理与特征提取库：**零运行时依赖**，内置 **100+ 种图像处理与视觉算法**，所有 API 直接收发 `BufferedImage`，一行完成常用操作。覆盖点运算、滤波、边缘、形态学、阈值分割、几何透视、形状拓扑、图像特征、FAST/ORB/SIFT/SURF 关键点、标注与 Swing 预览，并预留可插拔 GPU 加速 SPI。
 
 ![算法效果](docs/images/effects.png)
 
