@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FindBugsFilter>
+    <!--
+      公开 record/结果对象会直接暴露内部数组以避免每次访问都复制大块描述子；
+      调用方应把它们视为只读。这里排除对应的 EI_EXPOSE_REP/REP2 告警。
+    -->
+    <Match>
+        <Bug pattern="EI_EXPOSE_REP,EI_EXPOSE_REP2"/>
+    </Match>
+</FindBugsFilter>
